@@ -1,4 +1,4 @@
-# Data and code — Lassa fever multi-layer GIS study (revision 3)
+# Data and code — Lassa fever multi-layer GIS study 
 
 Everything in the statistical part of the manuscript (every number, Tables 1, 3, 4
 and 5, and Figures 1, 2, 3 and 5) is produced by the scripts in this folder from the
